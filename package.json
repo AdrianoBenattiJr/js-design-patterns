@@ -1,0 +1,22 @@
+{
+  "name": "js-design-patterns",
+  "version": "1.0.0",
+  "description": "A catalog of design patterns in modern JavaScript (ES Modules) — GoF, language patterns, and architectural patterns.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node scripts/run-all.js",
+    "list": "node scripts/run-all.js --list",
+    "pattern": "node scripts/run-all.js"
+  },
+  "keywords": [
+    "design-patterns",
+    "javascript",
+    "gof",
+    "solid",
+    "architecture"
+  ],
+  "license": "MIT"
+}
